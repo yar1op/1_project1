@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 hello!
 my name is yaroslav
+=======
+hello!m
+>>>>>>> new_file
